@@ -3,155 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Nola Ristiyanti | Software Developer</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <style type="text/tailwindcss">
-        @theme {
-            --font-body: "Inter", sans-serif;
-            --color-button-primary : #4a6cf7;
-        }
+    <meta name="description" content="Nola Ristiyanti - Software Developer specializing in backend development, enterprise applications, and full stack solutions.">
 
-        @layer components {
-            .section-container {
-                @apply max-w-6xl mx-auto px-4 md:px-6;
-            }
-            .section {
-                @apply py-8 md:py-12;
-            }
-            .nav-link {     
-                @apply text-sm font-semibold text-slate-700 hover:text-indigo-600; 
-            }
-            .btn { 
-                @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition; 
-            }
-            .btn-primary { 
-                @apply bg-indigo-600 text-white font-bold hover:bg-indigo-600/90; 
-            }
-            .btn-ghost { 
-                @apply border border-slate-200 bg-white text-slate-900 hover:bg-slate-50; 
-            }
-            .line-divider {
-                @apply h-px w-full bg-slate-200;
-            }
-            .h1 {
-                @apply text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900;
-            }
-            .h2 { 
-                @apply text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900; 
-            }
-            .h3 { 
-                @apply text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900; 
-            }
-            .sub-h1 {
-                @apply text-xl font-semibold text-slate-700;
-            }
-            .p-h1 {
-                @apply text-base text-slate-600;
-            }
-            .p-h2 {
-                @apply mx-auto mt-4 max-w-2xl text-slate-600; 
-            }
-            .p-header {
-                @apply text-xs font-semibold text-slate-500 uppercase tracking-widest;
-            }
-            .p-detail {
-                @apply text-xl font-bold text-slate-900;
-            }
-            .p-title {
-                @apply text-sm font-semibold text-slate-900;
-            }
-            .p-desc {
-                @apply text-sm text-slate-600;
-            }
-            .card { 
-                @apply rounded-2xl border border-slate-200 bg-white;
-            }
-            .card-body {
-                @apply p-6;
-            }
-            .card-muted { 
-                @apply rounded-2xl border border-slate-200 bg-slate-50; 
-            }
-            .badge { 
-                @apply inline-flex items-center rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700; 
-            }
-            .section-title { 
-                @apply text-sm font-semibold tracking-widest text-indigo-600 uppercase; 
-            }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-            .typing-wrap { 
-                display:inline-flex; align-items:baseline; 
-            }
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
 
-            .typing {
-                display: inline-block;
-                overflow: hidden;
-                white-space: nowrap;
-                width: 0;
-                animation:typeLoop 4s steps(22) infinite;
-            }
-
-            .cursor{
-                width: 2px;
-                height: 1.1em;
-                background: #22d3ee;
-                margin-left: 4px;
-                animation: blink .8s step-end infinite;
-            }
-
-            @keyframes typeLoop{
-                0%{ width: 0; }
-                40%{ width: 22ch; }
-                60%{ width: 22ch; }
-                100%{ width: 0; }
-            }
-
-            @keyframes blink{ 
-                50%{ opacity:0; } 
-            }
-            .modal { display: none; }
-            .modal:target { display: flex; }
-        }
-    </style>
+    <link rel="stylesheet" href="./css/output.css">
 </head>
 <body class="text-black">
-    <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur">
+    <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
         <div class="section-container">
             <div class="flex h-16 items-center justify-between">
-                <a href="#home" class="flex items-center gap-2">
+                <a href="#home" class="flex items-center gap-2" aria-label="Nola Ristiyanti - Home">
                     <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white font-extrabold">
                         NR
                     </span>
                     <span class="font-extrabold tracking-tight">Nola Ristiyanti</span>
                 </a>
 
-                <nav class="hidden items-center gap-8 lg:flex" aria-label="Toogle menu">
+                <nav class="hidden items-center gap-8 lg:flex" aria-label="Main navigation">
                     <a class="nav-link" href="#home">Home</a>
                     <a class="nav-link" href="#about">About</a>
                     <a class="nav-link" href="#skills">Skills</a>
-                    <a class="nav-link" href="#work">Work</a>
+                    <a class="nav-link" href="#experience">Experience</a>
+                    <a class="nav-link" href="#work">Projects</a>
                 </nav>
 
-                <a class="hidden lg:block btn btn-primary" href="https://drive.google.com/file/d/1ZsRR-tOO2Pk3bWHmxHCmT3IjEBk-354c/view?usp=sharing" target="_blank">Download CV</a>
+                <a class="hidden lg:inline-flex btn btn-primary" target="_blank" rel="noopener noreferrer"
+                    href="assets/Resume - Nola Ristiyanti.pdf">
+                    Download Resume
+                </a>
 
                 <details class="relative ml-auto group lg:hidden">
-                    <summary class="list-none cursor-pointer p-2 rounded-lg hover:border-1 hover:border-indigo-600" aria-label="Toggle menu">
+                    <summary class="list-none cursor-pointer p-2 rounded-lg hover:bg-slate-100" aria-label="Toggle menu">
                         <div class="block text-2xl group-open:hidden">☰</div>
                         <div class="hidden text-2xl group-open:block">✕</div>
                     </summary>
                     
-                    <div class="absolute right-0 mt-3 w-56 rounded-lg shadow-xl p-3 bg-white z-50">
-                        <nav class="flex flex-col gap-3">
+                    <div class="absolute right-0 mt-3 w-56 rounded-xl shadow-xl p-4 bg-white z-50 border border-slate-200">
+                        <nav class="flex flex-col gap-4">
                             <a class="nav-link" href="#home">Home</a>
                             <a class="nav-link" href="#about">About</a>
                             <a class="nav-link" href="#skills">Skills</a>
-                            <a class="nav-link" href="#work">Work</a>
+                            <a class="nav-link" href="#experience">Experience</a>
+                            <a class="nav-link" href="#work">Projects</a>
                         </nav>
 
                         <div class="line-divider my-4"></div>
 
-                        <a class="btn btn-primary w-full" href="https://drive.google.com/file/d/1ZsRR-tOO2Pk3bWHmxHCmT3IjEBk-354c/view?usp=sharing" target="_blank">Download CV</a>
+                        <a class="btn btn-primary w-full" target="_blank" rel="noopener noreferrer"
+                            href="assets/Resume - Nola Ristiyanti.pdf">
+                            Download Resume
+                        </a>
                     </div>
                 </details>
             </div>
@@ -159,143 +69,164 @@
     </header>
 
     <main>
-       <section id="home">
+        <section id="home">
             <div class="section-container section">
-                <div class="grid grid-cols-1 lg:grid-cols-15 gap-6 lg:gap-5 items-stretch">
+                <div class="grid grid-cols-1 lg:grid-cols-15 gap-8 lg:gap-5 items-center">
 
-                    <!-- LEFT -->
-                    <div class="lg:col-span-9 h-full flex flex-col">
+                    <!-- LEFT: Introduction -->
+                    <div class="lg:col-span-9 flex flex-col">
+
                         <div>
                             <p class="badge mb-4">Hey there, I am</p>
-                            <h1 class="h1 mb-4">Nola Ristiyanti</h1>
-                            <p class="sub-h1 mb-4">Software Developer</p>
-                            <p class="p-h1 mb-12">
-                                I build reliable backend systems and scalable APIs for modern applications.
-                                Focused on clean architecture, maintainable code, and turning real-world problems into efficient, production-ready solutions.
+
+                            <h1 class="h1 mb-4">
+                                Nola Ristiyanti
+                            </h1>
+
+                            <p class="sub-h1 mb-4">
+                                Software Developer
+                                <span class="text-indigo-600">
+                                    | Backend Development & Full Stack Solutions
+                                </span>
+                            </p>
+
+                            <p class="p-h1 mb-7 max-w-2xl leading-relaxed">
+                                I build reliable software applications, backend systems,
+                                and RESTful APIs that solve real-world business problems.
+                                With a focus on clean architecture and maintainable code,
+                                I turn technical requirements into practical software solutions.
                             </p>
                         </div>
 
-                        <div class="flex gap-3 mb-10">
-                            <a class="btn btn-primary" href="#about">Contact Me</a>
-                            <a class="btn btn-ghost" href="#work">View Projects</a>
-                        </div>
-                        
-                        <div class="flex flex-col sm:flex-row flex-wrap gap-4 justify-center sm:justify-start">
-                            <div class="card-muted card-body w-full sm:w-fit min-w-[140px]">
-                                <p class="p-header mb-2">Experience</p>
-                                <p class="p-detail">3+ yrs</p>
-                            </div>
+                        <!-- Action Buttons -->
+                        <div class="flex flex-wrap gap-3 mb-8">
+                            <a class="btn btn-primary" href="#contact">
+                                Contact Me
+                            </a>
 
-                            <div class="card-muted card-body w-full sm:w-fit min-w-[140px]">
-                                <p class="p-header mb-2">Projects</p>
-                                <p class="p-detail">10+</p>
+                            <a class="btn btn-ghost" href="#work">
+                                View Projects
+                            </a>
+                        </div>
+
+                        <!-- Statistics -->
+                        <div class="flex flex-wrap gap-3">
+
+                            <div class="card-muted card-body w-full sm:w-fit min-w-[150px]">
+                                <p class="p-header mb-2">Experience</p>
+                                <p class="p-detail">4+ Years</p>
                             </div>
 
                             <div class="card-muted card-body w-full sm:w-fit min-w-[160px]">
                                 <p class="p-header mb-2">Core Expertise</p>
-                                <p class="p-detail whitespace-nowrap">Backend & APIs</p>
+                                <p class="p-detail whitespace-nowrap">
+                                    Backend & APIs
+                                </p>
                             </div>
 
                         </div>
                     </div>
-                    <!-- RIGHT -->
-                    <div class="lg:col-span-6 h-full">
-                        <div class="
-                            w-full max-w-[260px] sm:max-w-xs
-                            mx-auto
-                            lg:ml-auto lg:mr-0 lg:max-w-sm
-                            mb-4
-                        ">
-                            <div class="rounded-3xl border border-slate-200 bg-white shadow-sm overflow-hidden">
-                                <img 
-                                    src="assets/upscalemedia-transformed.jpeg" 
-                                    alt="Nola photo" 
-                                    class="w-full aspect-[4/5] object-cover object-center 
-                                    transition duration-500 ease-out hover:scale-105"/>
-                            </div>
-                        </div>
 
-                        <div class="
-                            w-full max-w-[300px] sm:max-w-xs
-                            mx-auto
-                            lg:ml-auto lg:mr-0 lg:max-w-sm
-                            rounded-3xl border border-white/10 bg-black/80 p-4 shadow-2xl
-                            transition-transform duration-500 ease-out 
-                            lg:rotate-2 lg:hover:rotate-0
-                        ">
-                            <div class="flex gap-3 mb-3">
-                                <span class="h-3 w-3 rounded-full bg-red-500"></span>
-                                <span class="h-3 w-3 rounded-full bg-yellow-400"></span>
-                                <span class="h-3 w-3 rounded-full bg-green-500"></span>
+                    <!-- RIGHT: Profile & Terminal -->
+                    <div class="lg:col-span-6 min-w-0">
+
+                        <div class="w-full max-w-[260px] sm:max-w-[270px] lg:max-w-[290px] mx-auto">
+
+                            <!-- Profile Photo -->
+                            <div class="rounded-3xl border border-slate-200 bg-white shadow-sm overflow-hidden mb-4">
+                                <img
+                                    src="assets/upscalemedia-transformed.jpeg"
+                                    alt="Portrait of Nola Ristiyanti"
+                                    class="w-full aspect-[4/5] object-cover object-center transition duration-500 ease-out hover:scale-105"
+                                />
                             </div>
 
-                            <div class="font-mono text-sm sm:text-base space-y-1">
-                                <p>
-                                    <span class="text-cyan-400">$</span>
-                                    <span class="text-slate-400"> focus:</span>
-                                    <span class="text-white"> systems</span>
-                                </p>
+                            <!-- Terminal Card -->
+                            <div class="
+                                w-full
+                                rounded-3xl
+                                border border-white/10
+                                bg-black/80
+                                p-4
+                                shadow-2xl
+                                transition-transform duration-500 ease-out
+                                lg:rotate-2 lg:hover:rotate-0
+                            ">
 
-                                <p>
-                                    <span class="text-cyan-400">$</span>
-                                    <span class="text-slate-400"> building:</span>
-                                    <span class="text-white"> APIs</span>
-                                </p>
+                                <div class="flex gap-3 mb-3">
+                                    <span class="h-3 w-3 rounded-full bg-red-500"></span>
+                                    <span class="h-3 w-3 rounded-full bg-yellow-400"></span>
+                                    <span class="h-3 w-3 rounded-full bg-green-500"></span>
+                                </div>
 
-                                <p>
-                                    <span class="text-cyan-400">$</span>
-                                    <span class="text-slate-400"> status:</span>
-                                    <span class="typing-wrap ml-1">
-                                        <span class="text-white typing">obsessing over detail</span>
-                                        <span class="cursor"></span>
-                                    </span>
-                                </p>
+                                <div class="font-mono text-sm space-y-1">
+
+                                    <p>
+                                        <span class="text-cyan-400">$</span>
+                                        <span class="text-slate-400"> focus:</span>
+                                        <span class="text-white"> systems</span>
+                                    </p>
+
+                                    <p>
+                                        <span class="text-cyan-400">$</span>
+                                        <span class="text-slate-400"> building:</span>
+                                        <span class="text-white"> APIs & applications</span>
+                                    </p>
+
+                                    <p>
+                                        <span class="text-cyan-400">$</span>
+                                        <span class="text-slate-400"> status:</span>
+                                        <span class="typing-wrap ml-1">
+                                            <span class="text-white typing">always learning</span>
+                                            <span class="cursor"></span>
+                                        </span>
+                                    </p>
+
+                                </div>
                             </div>
+
                         </div>
                     </div>
+
                 </div>
             </div>
         </section>
 
         <section id="about" class="bg-slate-50">
             <div class="section-container section">
-                <div class="grid grid-cols-1 lg:grid-cols-15 gap-6 lg:gap-5">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-6 items-start">
 
-                    <!-- LEFT -->
-                    <div class="lg:col-span-8 h-full flex flex-col justify-between">
-                        <p class="section-title mb-3">ABOUT ME</p>
-                        <h2 class="h2">Build reliable systems, deliver scalable solutions</h2>
-                        
-                        <p class="p-h2 mb-8">
-                            I specialize in backend development, building clean and scalable systems. 
-                            Currently expanding into fullstack and exploring modern web technologies.
+                    <!-- LEFT: About Introduction -->
+                    <div class="lg:col-span-6 flex flex-col">
+
+                        <p class="section-title mb-3">
+                            ABOUT ME
                         </p>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="card card-body bg-white">
-                                <p class="p-title mb-2">Backend Services</p>
-                                <p class="p-desc">
-                                    Designing modular services, structured business logic, and maintainable system architecture.
-                                </p>
-                            </div>
+                        <h2 class="h2">
+                            Turning business requirements into reliable software solutions
+                        </h2>
 
-                            <div class="card card-body bg-white">
-                                <p class="p-title mb-2">REST APIs & Databases</p>
-                                <p class="p-desc">
-                                    Developing secure APIs and efficient data handling for consistent and scalable performance.
-                                </p>
-                            </div>
-                        </div>
+                        <p class="p-h2 mt-4 mx-0 max-w-none leading-relaxed">
+                            I am a Software Developer with over 4 years of experience developing and maintaining enterprise applications and web-based solutions. My professional experience spans backend development, RESTful APIs, system integration, and relational database management.
+
+                            With a background in Java, Spring, PHP, and Laravel, I focus on building maintainable software, implementing business logic, and delivering practical solutions aligned with business requirements.
+                        </p>
+
                     </div>
 
-                    <!-- RIGHT -->
-                    <div class="lg:col-span-7">
-                        <div class="card card-body bg-white flex flex-col h-full relative overflow-hidden isolate p-4">
+                    <!-- RIGHT: Contact Information -->
+                    <div class="lg:col-span-6 min-w-0">
 
-                            <p class="text-sm font-semibold text-slate-900">Connect With Me</p>
-                            
+                        <div id="contact"
+                            class="card card-body bg-white relative overflow-hidden isolate p-5 w-full">
+
+                            <p class="text-sm font-semibold text-slate-900">
+                                Connect With Me
+                            </p>
+
                             <p class="mt-3 text-slate-600">
-                                Open for freelance projects and long-term collaborations.
+                                Open to professional opportunities and freelance projects.
                             </p>
 
                             <div class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-emerald-600 bg-emerald-50 px-3 py-1.5 rounded-full w-fit">
@@ -305,47 +236,78 @@
 
                             <div class="line-divider my-6"></div>
 
-                            <div id="contact" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                
-                                <a class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
-                                    <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50 pointer-events-auto">
-                                        <img src="assets/email.png" class="h-5 w-5" alt="email">
+                            <!-- Contact Links -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+                                <!-- Email -->
+                                <button
+                                    type="button"
+                                    id="copyEmail"
+                                    aria-label="Copy email address"
+                                    class="flex items-center gap-1.5 p-3 rounded-2xl border border-gray-200 hover:bg-gray-50 transition w-full min-w-0">
+
+                                    <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-50">
+                                        <img src="assets/email.png" class="h-4 w-4 object-contain" alt="">
                                     </span>
-                                    <span class="text-sm font-semibold break-all">
+
+                                    <span class="text-sm font-semibold whitespace-nowrap">
                                         nolaristiyanti@gmail.com
                                     </span>
-                                </a>
+                                </button>
 
-                                <a href="https://www.linkedin.com/in/nola-ristiyanti/" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
-                                    <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                        <img src="assets/linkedin.png" class="h-5 w-5" alt="linkedin">
+                                <!-- LinkedIn -->
+                                <a
+                                    href="https://www.linkedin.com/in/nola-ristiyanti/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="flex items-center gap-1.5 p-3 rounded-2xl border border-gray-200 hover:bg-gray-50 transition w-full min-w-0">
+
+                                    <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-50">
+                                        <img src="assets/linkedin.png" class="h-4 w-4 object-contain" alt="">
                                     </span>
-                                    <span class="text-sm font-semibold">
+
+                                    <span class="text-sm font-semibold whitespace-nowrap">
                                         Nola Ristiyanti
                                     </span>
                                 </a>
 
-                                <a href="https://wa.me/6287896783709" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
-                                    <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                        <img src="assets/phone-call.png" class="h-5 w-5" alt="phone">
+                                <!-- WhatsApp -->
+                                <a
+                                    href="https://wa.me/6287896783709"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="flex items-center gap-1.5 p-3 rounded-2xl border border-gray-200 hover:bg-gray-50 transition w-full min-w-0">
+
+                                    <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-50">
+                                        <img src="assets/phone-call.png" class="h-4 w-4 object-contain" alt="">
                                     </span>
-                                    <span class="text-sm font-semibold">
+
+                                    <span class="text-sm font-semibold whitespace-nowrap">
                                         +62 878 9678 3709
                                     </span>
                                 </a>
 
-                                <a href="https://github.com/nolaristiyanti" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
-                                    <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                        <img src="assets/github.png" class="h-5 w-5" alt="github">
+                                <!-- GitHub -->
+                                <a
+                                    href="https://github.com/nolaristiyanti"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="flex items-center gap-1.5 p-3 rounded-2xl border border-gray-200 hover:bg-gray-50 transition w-full min-w-0">
+
+                                    <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-50">
+                                        <img src="assets/GitHub.png" class="h-4 w-4 object-contain" alt="">
                                     </span>
-                                    <span class="text-sm font-semibold">
+
+                                    <span class="text-sm font-semibold whitespace-nowrap">
                                         nolaristiyanti
                                     </span>
                                 </a>
 
                             </div>
 
+                            <!-- Decorative Background -->
                             <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-gradient-to-br from-indigo-200 to-purple-200 rounded-full blur-3xl opacity-40 -z-10 pointer-events-none"></div>
+
                         </div>
                     </div>
 
@@ -369,7 +331,7 @@
                         <div class="flex flex-wrap gap-2">
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/c-.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/C++.png" class="h-5 w-5 object-contain" alt="C++">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     C/C++
@@ -378,7 +340,7 @@
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/java-script.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/JavaScript.png" class="h-5 w-5" alt="JavaScipt">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     JavaScipt
@@ -387,7 +349,7 @@
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/java.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/Java.png" class="h-5 w-5 object-contain" alt="Java">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     Java
@@ -396,7 +358,7 @@
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/php.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/PHP.png" class="h-5 w-5 object-contain" alt="PHP">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     PHP
@@ -405,16 +367,7 @@
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/html-5.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    HTML5
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/database.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/database.png" class="h-5 w-5 object-contain" alt="SQL">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     SQL
@@ -423,189 +376,31 @@
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/css-3.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/Go.png" class="h-5 w-5 object-contain" alt="Go">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
-                                    CSS
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/golang-brands-solid.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    GO
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/dart-lang-brands-solid.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Dart
+                                    Go
                                 </span>
                             </div>
                         </div>
                     </div>
 
                     <div class="rounded-2xl border border-slate-200 p-6">
-                        <h2 class="h3 mb-3">Tools</h2>
+                        <h2 class="h3 mb-3">Frameworks & Web Technologies</h2>
                         <div class="line-divider my-4"></div>
                         <div class="flex flex-wrap gap-2">
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/git.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/Tailwind CSS.png" class="h-5 w-5 object-contain" alt="Tailwind CSS">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
-                                    Git
+                                    Tailwind CSS
                                 </span>
                             </div>
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/TortoiseSVN_recolored_indigo.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    TortoiseSVN
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/postman.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Postman
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/visual-studio-code.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    VS Code
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/android-studio.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Android Studio
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/laragon.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Laragon
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/swagger-svgrepo-com.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Swagger
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/figma.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Figma
-                                </span>
-                            </div>
-                            
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/mysql-workbench.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Mysql workbench
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="rounded-2xl border border-slate-200 p-6">
-                        <h2 class="h3 mb-3">Databases</h2>
-                        <div class="line-divider my-4"></div>
-                        <div class="flex flex-wrap gap-2">
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/oracle.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Oracle
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/mongodb.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    MongoDB
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/mysql.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    MySQL
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/no-data.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Realm
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/sqllite.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    SQLite
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="rounded-2xl border border-slate-200 p-6">
-                        <h2 class="h3 mb-3">Frameworks</h2>
-                        <div class="line-divider my-4"></div>
-                        <div class="flex flex-wrap gap-2">
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/tailwind-css.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Tailwind
-                                </span>
-                            </div>
-
-                            
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/bootstrap.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/Bootstrap.png" class="h-5 w-5 object-contain" alt="Bootstrap">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     Bootstrap
@@ -614,16 +409,25 @@
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/android.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/HTML5.png" class="h-5 w-5 object-contain" alt="HTML">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
-                                    Android SDK
+                                    HTML
                                 </span>
                             </div>
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/spring-boot.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/CSS3.png" class="h-5 w-5 object-contain" alt="CSS">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    CSS
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Spring.png" class="h-5 w-5 object-contain" alt="Spring">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     Spring
@@ -632,36 +436,16 @@
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/zk.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/zk.png" class="h-5 w-5 object-contain" alt="ZK">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     ZK
                                 </span>
                             </div>
 
-                            
-
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/flutter.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Flutter
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/angular.png" class="h-5 w-5" alt="c">
-                                </span>
-                                <span class="text-lg font-semibold text-gray-700">
-                                    Angular
-                                </span>
-                            </div>
-
-                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
-                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/laravel.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/Laravel.png" class="h-5 w-5 object-contain" alt="Laravel">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     Laravel
@@ -670,10 +454,217 @@
 
                             <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
                                 <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
-                                    <img src="assets/react.png" class="h-5 w-5" alt="c">
+                                    <img src="assets/React.png" class="h-5 w-5 object-contain" alt="React">
                                 </span>
                                 <span class="text-lg font-semibold text-gray-700">
                                     React
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Gin.png" class="h-5 w-5 object-contain" alt="Gin">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Gin
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 p-6">
+                        <h2 class="h3 mb-3">Databases & Caching</h2>
+                        <div class="line-divider my-4"></div>
+                        <div class="flex flex-wrap gap-2">
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Oracle.png" class="h-5 w-5 object-contain" alt="Oracle">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Oracle
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/MongoDB.png" class="h-5 w-5 object-contain" alt="MongoDB">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    MongoDB
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/MySQL.png" class="h-5 w-5 object-contain" alt="MySQL">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    MySQL
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Realm.png" class="h-5 w-5 object-contain" alt="Realm">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Realm
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/SQLite.png" class="h-5 w-5 object-contain" alt="SQLite">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    SQLite
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/PostgresSQL.png" class="h-5 w-5 object-contain" alt="PostgresSQL">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    PostgresSQL
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Redis.png" class="h-5 w-5 object-contain" alt="Redis">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Redis
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 p-6">
+                        <h2 class="h3 mb-3">Development Tools</h2>
+                        <div class="line-divider my-4"></div>
+                        <div class="flex flex-wrap gap-2">
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Git.png" class="h-5 w-5 object-contain" alt="Git">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Git
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/TortoiseSVN.png" class="h-5 w-5 object-contain" alt="TortoiseSVN">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    TortoiseSVN
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Android Studio.png" class="h-5 w-5 object-contain" alt="Android Studio">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Android Studio
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Postman.png" class="h-5 w-5 object-contain" alt="Postman">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Postman
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Visual Studio Code.png" class="h-5 w-5 object-contain" alt="VS Code">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    VS Code
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Swagger.png" class="h-5 w-5 object-contain" alt="Swagger">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Swagger
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Figma.png" class="h-5 w-5 object-contain" alt="Figma">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Figma
+                                </span>
+                            </div>
+                            
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/mysqlworkbench.png" class="h-5 w-5 object-contain" alt="Mysql workbench">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Mysql workbench
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Cursor.png" class="h-5 w-5 object-contain" alt="Cursor">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Cursor
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 p-6 sm:col-span-2">
+                        <h2 class="h3 mb-3">DevOps & Deployment</h2>
+                        <div class="line-divider my-4"></div>
+                        <div class="flex flex-wrap gap-2">
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Docker.png" class="h-5 w-5 object-contain" alt="Docker">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Docker
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/Jenkins.png" class="h-5 w-5 object-contain" alt="Jenkins">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    Jenkins
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/CI-CD.png" class="h-5 w-5 object-contain" alt="CI/CD">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    CI/CD
+                                </span>
+                            </div>
+
+                            <div class="flex items-center rounded-2xl border border-gray-200 bg-white px-4 py-2 transition hover:border-indigo-400 hover:shadow-md">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-tailkit-card-icon-primary rounded-lg">
+                                    <img src="assets/cloud-server.png" class="h-5 w-5 object-contain" alt="VPS">
+                                </span>
+                                <span class="text-lg font-semibold text-gray-700">
+                                    VPS
                                 </span>
                             </div>
                         </div>
@@ -681,11 +672,128 @@
                 </div>
             </div>
         </section>
+             
+        <section id="experience" class="bg-slate-50">
+            <div class="section-container section">
+
+                <!-- Section Heading -->
+                <div class="text-center mb-10">
+                    <h2 class="h2">Professional Experience</h2>
+                    <p class="p-h2">
+                        A brief overview of my professional journey in software development.
+                    </p>
+                </div>
+
+                <!-- Career Timeline -->
+                <div class="relative max-w-4xl mx-auto">
+
+                    <!-- Timeline Line -->
+                    <div class="absolute left-[11px] top-2 bottom-2 w-px bg-slate-200
+                                md:left-1/2 md:-translate-x-1/2"></div>
+
+                    <!-- Experience 1 -->
+                    <div class="relative grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-10 mb-8">
+
+                        <!-- Timeline Marker -->
+                        <div class="absolute left-[5px] top-7 z-10 h-3.5 w-3.5 rounded-full
+                                    border-[3px] border-indigo-600 bg-white
+                                    md:left-1/2 md:-translate-x-1/2"></div>
+
+                        <!-- Period -->
+                        <div class="pl-10 md:pl-0 md:pr-10 md:text-right md:pt-6">
+                            <p class="text-sm font-semibold text-indigo-600">
+                                April 2026 – October 2026
+                            </p>
+                            <p class="text-sm text-slate-500 mt-1">
+                                Contract · West Jakarta, Indonesia
+                            </p>
+                        </div>
+
+                        <!-- Experience Card -->
+                        <div class="pl-10 md:pl-0">
+                            <div class="rounded-2xl border border-slate-200 p-6
+                                        transition hover:border-indigo-300 hover:shadow-md">
+
+                                <h3 class="h3 mb-2">
+                                    Full Stack Web Developer
+                                </h3>
+
+                                <p class="text-base font-semibold text-indigo-600 mb-3">
+                                    Direktorat Jenderal Pembiayaan Infrastruktur
+                                    Pekerjaan Umum
+                                </p>
+
+                                <p class="text-sm leading-relaxed text-slate-600">
+                                    Government web application development and
+                                    maintenance, supporting infrastructure project
+                                    monitoring and business processes.
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2 -->
+                    <div class="relative grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-10">
+
+                        <!-- Timeline Marker -->
+                        <div class="absolute left-[5px] top-7 z-10 h-3.5 w-3.5 rounded-full
+                                    border-[3px] border-indigo-600 bg-white
+                                    md:left-1/2 md:-translate-x-1/2"></div>
+
+                        <!-- Period -->
+                        <div class="pl-10 md:pl-0 md:pr-10 md:text-right md:pt-6">
+                            <p class="text-sm font-semibold text-indigo-600">
+                                January 2022 – October 2025
+                            </p>
+                            <p class="text-sm text-slate-500 mt-1">
+                                Full-time · Central Jakarta, Indonesia
+                            </p>
+                        </div>
+
+                        <!-- Experience Card -->
+                        <div class="pl-10 md:pl-0">
+                            <div class="rounded-2xl border border-slate-200 p-6
+                                        transition hover:border-indigo-300 hover:shadow-md">
+
+                                <h3 class="h3 mb-2">
+                                    Application Development Specialist
+                                </h3>
+
+                                <p class="text-base font-semibold text-indigo-600 mb-3">
+                                    PT Surya Madistrindo
+                                </p>
+
+                                <p class="text-sm leading-relaxed text-slate-600">
+                                    Enterprise application development and maintenance,
+                                    focusing on backend services, RESTful APIs,
+                                    and database management.
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Resume CTA -->
+                <div class="text-center mt-10">
+                    <a href="assets/Resume - Nola Ristiyanti.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-ghost inline-flex items-center gap-2">
+                        View Resume
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
 
         <section id="work" class="bg-slate-50">
             <div class="section-container section">
                 <div class="text-center">
-                    <h2 class="h2">Recent Works</h2>
+                    <h2 class="h2">Recent Projects</h2>
                     <p class="p-h2 mb-8">
                         Selected projects across web, graphics, and app UI.
                     </p>
@@ -695,13 +803,76 @@
                     <article class="card group transition-all duration-300 ease-out hover:-translate-y-1 hover:border-indigo-400 hover:shadow-lg">
                         <div class="relative overflow-hidden rounded-t-2xl aspect-[16/9]">
                             <img class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+                                src="assets/Inventory Management App.png" alt="apis" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent"></div>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="text-base font-extrabold text-slate-900 mb-2">Inventory Management System</h3>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">Manage products, categories, and stock transactions.</p>
+
+                            <a href="#modal-inventory"
+                                class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
+                                        text-sm font-semibold text-slate-700 shadow-sm transition
+                                        hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700
+                                        hover:gap-2">
+                                View details <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card group transition-all duration-300 ease-out hover:-translate-y-1 hover:border-indigo-400 hover:shadow-lg">
+                        <div class="relative overflow-hidden rounded-t-2xl aspect-[16/9]">
+                            <img class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+                                src="assets/BrewPOS Dashboard.png" alt="apis" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent"></div>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="text-base font-extrabold text-slate-900 mb-2">BrewPOS</h3>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">A Point of Sales System for Managing Coffee Shop Transactions and Sales Reports.</p>
+
+                            <a href="#modal-brewpos"
+                                class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
+                                        text-sm font-semibold text-slate-700 shadow-sm transition
+                                        hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700
+                                        hover:gap-2">
+                                View details <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card group transition-all duration-300 ease-out hover:-translate-y-1 hover:border-indigo-400 hover:shadow-lg">
+                        <div class="relative overflow-hidden rounded-t-2xl aspect-[16/9]">
+                            <img class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+                                src="assets/Swagger-Roomly.png" alt="apis" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent"></div>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="text-base font-extrabold text-slate-900 mb-2">Roomly API</h3>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">Go Backend API for Room & Facility Booking Management.</p>
+
+                            <a href="#modal-roomly"
+                                class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
+                                        text-sm font-semibold text-slate-700 shadow-sm transition
+                                        hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700
+                                        hover:gap-2">
+                                View details <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card group transition-all duration-300 ease-out hover:-translate-y-1 hover:border-indigo-400 hover:shadow-lg">
+                        <div class="relative overflow-hidden rounded-t-2xl aspect-[16/9]">
+                            <img class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
                                 src="assets/ss-apis.png" alt="apis" />
                             <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent"></div>
                         </div>
 
                         <div class="p-6">
                             <h3 class="text-base font-extrabold text-slate-900 mb-2">Digital Product Marketplace API</h3>
-                            <p class="text-sm text-slate-600 mb-2">Laravel RESTful Service.</p>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">Laravel RESTful Service.</p>
 
                             <a href="#modal-apis"
                                 class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
@@ -722,7 +893,7 @@
 
                         <div class="p-6">
                             <h3 class="text-base font-extrabold text-slate-900 mb-2">LMS Data Architecture Project</h3>
-                            <p class="text-sm text-slate-600 mb-2">Building Structured Data Systems with MySQL.</p>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">Building Structured Data Systems with MySQL.</p>
 
                             <a href="#modal-mysql"
                                 class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
@@ -737,13 +908,13 @@
                     <article class="card group transition-all duration-300 ease-out hover:-translate-y-1 hover:border-indigo-400 hover:shadow-lg">
                         <div class="relative overflow-hidden rounded-t-2xl aspect-[16/9]">
                             <img class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
-                                src="assets/ss-nolas-portofolio.jpeg" alt="nolas-portofolio" />
+                                src="assets/Portofolio.png" alt="nolas-portofolio" />
                             <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent"></div>
                         </div>
 
                         <div class="p-6">
                             <h3 class="text-base font-extrabold text-slate-900 mb-2">Nola's Portofolio</h3>
-                            <p class="text-sm text-slate-600 mb-2">Design. Build. Refine.</p>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">Design. Build. Refine.</p>
 
                             <a href="#modal-portofolio"
                                 class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
@@ -764,7 +935,7 @@
 
                         <div class="p-6">
                             <h3 class="text-base font-extrabold text-slate-900 mb-2">Tailkit</h3>
-                            <p class="text-sm text-slate-600 mb-2">Build Faster with Tailwind.</p>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">Build Faster with Tailwind.</p>
 
                             <a href="#modal-tailkit"
                                 class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
@@ -785,7 +956,7 @@
 
                         <div class="p-6">
                             <h3 class="text-base font-extrabold text-slate-900 mb-2">Solocode</h3>
-                            <p class="text-sm text-slate-600 mb-2">Learn to Code with Confidence.</p>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">Learn to Code with Confidence.</p>
 
                             <a href="#modal-solocode"
                                 class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
@@ -806,7 +977,7 @@
 
                         <div class="p-6">
                             <h3 class="text-base font-extrabold text-slate-900 mb-2">Tes ADHD</h3>
-                            <p class="text-sm text-slate-600 mb-2">Smarter Early Detection for ADHD.</p>
+                            <p class="text-sm text-slate-600 mb-3 line-clamp-2 min-h-[2.5rem]">Smarter Early Detection for ADHD.</p>
 
                             <a href="#modal-adhd"
                                 class="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5
@@ -823,35 +994,70 @@
     </main>
 
     <footer class="border-t border-slate-200 bg-white">
-        <div class="section-container py-10">
-            <div class="grid gap-10 lg:grid-cols-2 justify-center">
-                <div>
-                    <a href="#home" class="flex items-center gap-2">
-                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white font-extrabold">NR</span>
-                        <span class="font-extrabold tracking-tight">Nola Ristiyanti</span>
-                    </a>
-                    <p class="mt-4 max-w-md text-sm text-slate-600">
-                        Building structured, scalable interfaces with clarity and purpose.
-                    </p>
-                </div>
+    <div class="section-container py-10">
 
-                <div>
-                    <p class="text-sm font-extrabold text-slate-900">Quick Links</p>
-                    <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                        <li><a class="hover:text-slate-900" href="#about">About</a></li>
-                        <li><a class="hover:text-slate-900" href="#skills">Skills</a></li>
-                        <li><a class="hover:text-slate-900" href="#work">Work</a></li>
-                    </ul>
-                </div>
+        <div class="grid gap-10 sm:grid-cols-2">
+
+            <!-- Brand & Description -->
+            <div>
+                <a href="#home" class="inline-flex items-center gap-2">
+                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white font-extrabold">
+                        NR
+                    </span>
+                    <span class="font-extrabold tracking-tight text-slate-900">
+                        Nola Ristiyanti
+                    </span>
+                </a>
+
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Software Developer focused on building reliable backend systems and practical full-stack applications.
+                </p>
             </div>
 
-            <div class="line-divider m-4"></div>
+            <!-- Quick Links -->
+            <div class="sm:justify-self-end">
+                <p class="text-sm font-extrabold text-slate-900">
+                    Quick Links
+                </p>
 
-            <p class="text-center text-sm text-slate-500">
-                All rights reserved © 2026 Portfolio Creative
-            </p>
+                <ul class="mt-4 grid grid-cols-2 gap-x-8 gap-y-2 text-sm text-slate-600">
+                    <li>
+                        <a class="hover:text-indigo-600 transition" href="#home">Home</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-indigo-600 transition" href="#about">About</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-indigo-600 transition" href="#skills">Skills</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-indigo-600 transition" href="#experience">Experience</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-indigo-600 transition" href="#work">Projects</a>
+                    </li>
+                </ul>
+            </div>
+
         </div>
-    </footer>
+
+        <!-- Divider -->
+        <div class="line-divider my-8"></div>
+
+        <!-- Copyright -->
+        <div class="flex flex-col items-center justify-between gap-3 text-center sm:flex-row">
+            <p class="text-sm text-slate-500">
+                © <span id="current-year"></span> Nola Ristiyanti. All rights reserved.
+            </p>
+
+            <a href="#home"
+               class="text-sm font-medium text-slate-500 hover:text-indigo-600 transition">
+                Back to top ↑
+            </a>
+        </div>
+
+    </div>
+</footer>
 
     <div id="modal-adhd" class="modal fixed inset-0 z-50 items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
         <a href="#works" class="absolute inset-0" aria-label="Close modal"></a>
@@ -932,7 +1138,7 @@
                         <h4 class="text-sm font-bold text-slate-900">Link Source Code</h4>
                         <a href="https://github.com/nolaristiyanti/tes-adhd" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
                             <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                <img src="assets/github.png" class="h-5 w-5" alt="linkedin">
+                                <img src="assets/GitHub.png" class="h-5 w-5" alt="linkedin">
                             </span>
                             <span class="text-sm font-semibold">
                                 https://github.com/nolaristiyanti/tes-adhd
@@ -944,14 +1150,6 @@
             </div>
 
             <div class="flex items-center justify-end gap-3 border-t border-slate-200 px-6 py-4"></div>
-        <!-- <div class="flex items-center justify-end gap-3 border-t border-slate-200 px-6 py-4">
-            <a href="#works" class="rounded-xl px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 transition">
-                Close
-            </a>
-            <a href="#" class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 transition">
-                Open Project
-            </a>
-        </div> -->
         </div>
     </div>
 
@@ -1020,7 +1218,7 @@
                         <h4 class="text-sm font-bold text-slate-900">Link Source Code</h4>
                         <a href="https://github.com/nolaristiyanti/solocode-learning-management-system" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
                             <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                <img src="assets/github.png" class="h-5 w-5" alt="linkedin">
+                                <img src="assets/GitHub.png" class="h-5 w-5" alt="linkedin">
                             </span>
                             <span class="text-sm font-semibold">
                                 https://github.com/nolaristiyanti/solocode-learning-management-system
@@ -1099,7 +1297,7 @@
                         <h4 class="text-sm font-bold text-slate-900">Link Source Code</h4>
                         <a href="https://github.com/nolaristiyanti/tailkit-startup-tailwind-css-templates" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
                             <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                <img src="assets/github.png" class="h-5 w-5" alt="linkedin">
+                                <img src="assets/GitHub.png" class="h-5 w-5" alt="linkedin">
                             </span>
                             <span class="text-sm font-semibold">
                                 https://github.com/nolaristiyanti/tailkit-startup-tailwind-css-templates
@@ -1130,7 +1328,7 @@
 
             <div class="max-h-[70vh] overflow-y-auto px-6 py-5">
                 <div class="space-y-6">
-                    <img src="assets/ss-nolas-portofolio.jpeg" alt="result">
+                    <img src="assets/Portofolio.png" alt="result">
                     <section>
                         <h4 class="text-sm font-bold text-slate-900">Description</h4>
                         <p class="mt-2 text-sm text-slate-600 leading-relaxed">
@@ -1179,7 +1377,7 @@
                         <h4 class="text-sm font-bold text-slate-900">Link Source Code</h4>
                         <a href="https://github.com/nolaristiyanti/nolas-portofolio" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
                             <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                <img src="assets/github.png" class="h-5 w-5" alt="linkedin">
+                                <img src="assets/GitHub.png" class="h-5 w-5" alt="linkedin">
                             </span>
                             <span class="text-sm font-semibold">
                                 https://github.com/nolaristiyanti/nolas-portofolio
@@ -1273,7 +1471,7 @@
                         <h4 class="text-sm font-bold text-slate-900">Link Source Code</h4>
                         <a href="https://github.com/nolaristiyanti/lms-mini-project-database" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
                             <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                <img src="assets/github.png" class="h-5 w-5" alt="linkedin">
+                                <img src="assets/GitHub.png" class="h-5 w-5" alt="linkedin">
                             </span>
                             <span class="text-sm font-semibold">
                                 https://github.com/nolaristiyanti/lms-mini-project-database
@@ -1393,7 +1591,7 @@
                         <h4 class="text-sm font-bold text-slate-900">Link Source Code</h4>
                         <a href="https://github.com/nolaristiyanti/marketplace-digital-rest-api" target="_blank" class="flex items-center p-1 rounded-2xl border border-gray-200 hover:bg-gray-50 transition">
                             <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50">
-                                <img src="assets/github.png" class="h-5 w-5" alt="linkedin">
+                                <img src="assets/GitHub.png" class="h-5 w-5" alt="linkedin">
                             </span>
                             <span class="text-sm font-semibold">
                                 https://github.com/nolaristiyanti/marketplace-digital-rest-api
@@ -1407,5 +1605,693 @@
             <div class="flex items-center justify-end gap-3 border-t border-slate-200 px-6 py-4"></div>
         </div>
     </div>
+
+    <div id="modal-roomly" class="modal fixed inset-0 z-50 items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+        <a href="#works" class="absolute inset-0" aria-label="Close modal"></a>
+        <div class="relative w-full max-w-3xl rounded-2xl bg-white shadow-xl ring-1 ring-black/5 overflow-hidden">
+            <div class="flex items-start justify-between gap-4 border-b border-slate-200 px-6 py-4">
+                <div>
+                    <h3 class="text-base font-extrabold text-slate-900">Roomly API</h3>
+                    <p class="mt-1 text-sm text-slate-600">Room & Facility Booking Management System</p>
+                </div>
+
+                <a href="#works" class="inline-flex h-10 w-10 items-center justify-center rounded-xl hover:bg-slate-100 transition" aria-label="Close modal">
+                    ✕
+                </a>
+            </div>
+
+            <div class="max-h-[70vh] overflow-y-auto px-6 py-5">
+                <div class="space-y-6">
+                    <img src="assets/Swagger-Roomly.png" alt="result">
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Description</h4>
+                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                            A RESTful backend API built using Go and Gin to manage room and facility bookings.
+                            The system provides user authentication, role-based access control, master data management, and booking operations.
+                            It focuses on data consistency, secure session management, and preventing booking conflicts through database transactions and row-level locking.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">What I Did</h4>
+                        <ul class="mt-2 list-disc pl-5 text-sm text-slate-600 space-y-1">
+                            <li>Designed and developed a RESTful API using Go and Gin with a modular domain-based architecture.</li>
+                            <li>Implemented user registration, login, and logout using JWT authentication and Redis session management.</li>
+                            <li>Developed Role-Based Access Control (RBAC) to separate Regular User and Administrator permissions.</li>
+                            <li>Implemented CRUD operations for user accounts, rooms, and facilities.</li>
+                            <li>Developed booking management features with business rule validation and overlapping schedule detection.</li>
+                            <li>Implemented PostgreSQL transactions and row-level locking to prevent concurrent double bookings.</li>
+                            <li>Integrated Swagger / OpenAPI for interactive API documentation.</li>
+                            <li>Configured Docker Compose to orchestrate the API, PostgreSQL, and Redis services.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Key Focus</h4>
+                        <ul class="mt-2 list-disc pl-5 text-sm text-slate-600 space-y-1">
+                            <li>Backend development using Go and Gin.</li>
+                            <li>Modular architecture with Handler, Usecase, and Repository layers.</li>
+                            <li>RESTful API design and implementation.</li>
+                            <li>Authentication & Authorization using JWT, Redis, and RBAC.</li>
+                            <li>Relational database design and ORM integration.</li>
+                            <li>Database transactions and concurrency control.</li>
+                            <li>API documentation using Swagger / OpenAPI.</li>
+                            <li>Containerized development environment using Docker Compose.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Tech Stack</h4>
+                        <ul class="mt-2 list-disc pl-5 text-sm text-slate-600 space-y-1">
+                            <li>Go 1.27.2.</li>
+                            <li>Gin Framework.</li>
+                            <li>PostgreSQL 17.</li>
+                            <li>GORM.</li>
+                            <li>Redis 7.</li>
+                            <li>JWT.</li>
+                            <li>bcrypt.</li>
+                            <li>Docker & Docker Compose.</li>
+                            <li>Swagger / OpenAPI.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">API Features</h4>
+                        <ul class="mt-2 list-disc pl-5 text-sm text-slate-600 space-y-1">
+                            <li>Authentication API (Register, Login, Logout).</li>
+                            <li>User Management API.</li>
+                            <li>User Profile API.</li>
+                            <li>Room Management API.</li>
+                            <li>Facility Management API.</li>
+                            <li>Booking Management API (Create, List, Detail, Cancel).</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Advanced Features</h4>
+                        <ul class="mt-2 list-disc pl-5 text-sm text-slate-600 space-y-1">
+                            <li>JWT session tracking using Redis JTI.</li>
+                            <li>Immediate session invalidation on logout.</li>
+                            <li>Transactional booking with PostgreSQL ACID transactions.</li>
+                            <li>Row-level locking using SELECT ... FOR UPDATE.</li>
+                            <li>Booking overlap detection and conflict prevention.</li>
+                            <li>Business rule validation for operating days, hours, and booking intervals.</li>
+                            <li>Many-to-many relationship between rooms and facilities.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Security & System Design</h4>
+                        <ul class="mt-2 list-disc pl-5 text-sm text-slate-600 space-y-1">
+                            <li>Password hashing using bcrypt.</li>
+                            <li>JWT authentication with Redis-based session validation.</li>
+                            <li>Role-based authorization middleware.</li>
+                            <li>Separation of concerns using Handler, Usecase, and Repository layers.</li>
+                            <li>Manual dependency injection.</li>
+                            <li>Standardized JSON response structure.</li>
+                            <li>Structured logging using Go slog and X-Request-ID tracking.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Booking Business Rules</h4>
+                        <ul class="mt-2 list-disc pl-5 text-sm text-slate-600 space-y-1">
+                            <li>Bookings are available Monday to Friday, 08:00–17:00 WIB.</li>
+                            <li>Bookings use 60-minute increments, with a minimum duration of one hour and a maximum of nine hours.</li>
+                            <li>The lunch period (12:00–13:00 WIB) remains bookable.</li>
+                            <li>Bookings must be scheduled on the same date and cannot be made for past times.</li>
+                            <li>Overlapping confirmed bookings are rejected, while adjacent time slots are allowed.</li>
+                            <li>Cancelled bookings release their time slots while preserving booking history.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Result</h4>
+                        <p class="text-sm text-slate-600">
+                            Successfully developed a modular backend booking API with 24 API operations across 17 unique paths and 5 core database tables.
+                            The system implements secure authentication, role-based access control, and transactional booking operations with concurrency protection.
+                            Functional flows and concurrent booking scenarios have been verified in a local Docker Compose environment.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-3">Project Links</h4>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+                            <!-- GitHub Repository -->
+                            <a href="https://github.com/nolaristiyanti/roomly-api"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-slate-100 transition group-hover:bg-white">
+                                    <img src="assets/GitHub.png"
+                                        class="h-6 w-6 object-contain"
+                                        alt="GitHub">
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">
+                                        Source Code
+                                    </span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">
+                                        GitHub Repository
+                                    </span>
+                                </span>
+
+                                <svg class="h-4 w-4 shrink-0 text-slate-400 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-indigo-600"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M7 17L17 7M7 7h10v10"/>
+                                </svg>
+                            </a>
+
+                            <!-- Project Deck -->
+                            <a href="assets/Roomly.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 transition group-hover:bg-white">
+                                    <img src="assets/powerpoint.png"
+                                        class="h-6 w-6 object-contain"
+                                        alt="Project Presentation">
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">
+                                        Project Deck
+                                    </span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">
+                                        Presentation · PDF
+                                    </span>
+                                </span>
+
+                                <svg class="h-4 w-4 shrink-0 text-slate-400 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-indigo-600"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M7 17L17 7M7 7h10v10"/>
+                                </svg>
+                            </a>
+
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+
+            <div class="flex items-center justify-end gap-3 border-t border-slate-200 px-6 py-4"></div>
+        </div>
+    </div>
+
+    <div id="modal-brewpos" class="modal fixed inset-0 z-50 items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+        <a href="#works" class="absolute inset-0" aria-label="Close modal"></a>
+        <div class="relative w-full max-w-3xl rounded-2xl bg-white shadow-xl ring-1 ring-black/5 overflow-hidden">
+            <div class="flex items-start justify-between gap-4 border-b border-slate-200 px-6 py-4">
+                <div>
+                    <h3 class="text-base font-extrabold text-slate-900">BrewPOS</h3>
+                    <p class="mt-1 text-sm text-slate-600">Smart Point of Sales System</p>
+                </div>
+
+                <a href="#works" class="inline-flex h-10 w-10 items-center justify-center rounded-xl hover:bg-slate-100 transition" aria-label="Close modal">
+                    ✕
+                </a>
+            </div>
+
+            <div class="max-h-[70vh] overflow-y-auto px-6 py-5">
+                <div class="space-y-6">
+                    <img src="assets/BrewPOS Dashboard.png" alt="result">
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Description</h4>
+                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                            BrewPOS is a full-stack Point of Sales system designed for coffee shop operations.
+                            It integrates sales transactions, product and inventory management, cashier operations,
+                            and business intelligence dashboards into a centralized application.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">What I Did</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Developed the backend REST API using Laravel 10.</li>
+                            <li>Built the frontend application using React JS and Tailwind CSS.</li>
+                            <li>Designed the relational database structure using MySQL.</li>
+                            <li>Implemented authentication and role-based access control using Laravel Sanctum.</li>
+                            <li>Integrated frontend and backend communication through Axios.</li>
+                            <li>Implemented sales transaction processing, inventory updates, and business reporting features.</li>
+                            <li>Configured frontend and backend cloud deployment.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Key Focus</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Point of Sales and cashier transaction workflows.</li>
+                            <li>Automated inventory deduction after successful checkout.</li>
+                            <li>Role-based access for Admin and Cashier users.</li>
+                            <li>Business intelligence dashboard for sales and inventory monitoring.</li>
+                            <li>Responsive user interface for different cashier devices.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Tech Stack</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">Laravel 10</span>
+                            <span class="skill-tag">React JS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Laravel Sanctum</span>
+                            <span class="skill-tag">Axios</span>
+                            <span class="skill-tag">Vercel</span>
+                            <span class="skill-tag">Railway</span>
+                        </div>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Core Application Features</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Product and category management with CRUD operations.</li>
+                            <li>Product search, pagination, and stock monitoring.</li>
+                            <li>Sales cart management with interactive quantity and price calculations.</li>
+                            <li>Checkout with Cash and QRIS payment methods.</li>
+                            <li>Automatic stock deduction and transaction history recording.</li>
+                            <li>Digital receipt generation with printable receipt format.</li>
+                            <li>Sales reports, revenue summaries, and best-selling product analysis.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Security & System Design</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Laravel Sanctum token-based API authentication.</li>
+                            <li>Role-Based Access Control (RBAC) for Admin and Cashier roles.</li>
+                            <li>Protected frontend routes and API endpoints.</li>
+                            <li>Separation between React frontend and Laravel REST API backend.</li>
+                            <li>Database transaction handling for sales processing.</li>
+                            <li>MySQL relational database with 8 tables and 5 main business entities.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-2">
+                            Role-Based Access
+                        </h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li><strong>Admin:</strong> Full access to product, category, and staff management, business dashboards, cashier transactions, and financial reports.</li>
+                            <li><strong>Cashier:</strong> Access to cashier transactions and a limited dashboard, without access to product management, staff management, or financial reports.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Booking Business Rules</h4>
+                        <ul class="mt-2 list-disc pl-5 text-sm text-slate-600 space-y-1">
+                            <li>Bookings are available Monday to Friday, 08:00–17:00 WIB.</li>
+                            <li>Bookings use 60-minute increments, with a minimum duration of one hour and a maximum of nine hours.</li>
+                            <li>The lunch period (12:00–13:00 WIB) remains bookable.</li>
+                            <li>Bookings must be scheduled on the same date and cannot be made for past times.</li>
+                            <li>Overlapping confirmed bookings are rejected, while adjacent time slots are allowed.</li>
+                            <li>Cancelled bookings release their time slots while preserving booking history.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-2">
+                            Deployment & Live Demo
+                        </h4>
+                        <p class="text-sm leading-relaxed text-slate-600 mb-2">
+                            The frontend and backend are deployed separately, with the React application hosted on Vercel and the Laravel REST API hosted on Railway.
+                        </p>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Frontend deployment: Vercel.</li>
+                            <li>Backend API deployment: Railway.</li>
+                            <li>Git-based deployment workflow for frontend and backend repositories.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Result</h4>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            Successfully developed a full-stack POS application with 7 UI pages,
+                            11 reusable components, 6 API modules, 8 database tables, and 2 user roles.
+                            The system brings together cashier operations, inventory management,
+                            and business reporting in one application.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-3">
+                            Project Links
+                        </h4>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+                            <!-- Live Application -->
+                            <a href="https://pos-lite-frontend.vercel.app"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 transition group-hover:bg-white">
+                                    <svg class="h-5 w-5 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 3v2m7.071 2.929l-1.414 1.414M21 12h-2M5 12H3m3.343-5.657L4.929 4.929M12 19v2m7.071-2.929l-1.414-1.414M12 12l4-4"/>
+                                    </svg>
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">Live Application</span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">Frontend · Vercel</span>
+                                </span>
+
+                                <span class="text-slate-400 group-hover:text-indigo-600">&nearr;</span>
+                            </a>
+
+                            <!-- Frontend Repository -->
+                            <a href="https://github.com/nolaristiyanti/pos-lite-frontend"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-slate-100 transition group-hover:bg-white">
+                                    <img src="assets/GitHub.png" class="h-6 w-6 object-contain" alt="GitHub">
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">Frontend Source Code</span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">React · GitHub</span>
+                                </span>
+
+                                <span class="text-slate-400 group-hover:text-indigo-600">&nearr;</span>
+                            </a>
+
+                            <!-- Backend Repository -->
+                            <a href="https://github.com/nolaristiyanti/pos_lite"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-slate-100 transition group-hover:bg-white">
+                                    <img src="assets/GitHub.png" class="h-6 w-6 object-contain" alt="GitHub">
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">Backend Source Code</span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">Laravel API · GitHub</span>
+                                </span>
+
+                                <span class="text-slate-400 group-hover:text-indigo-600">&nearr;</span>
+                            </a>
+
+                            <!-- Project Deck -->
+                            <a href="assets/BrewPOS.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 transition group-hover:bg-white">
+                                    <img src="assets/powerpoint.png" class="h-6 w-6 object-contain" alt="Project Deck">
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">Project Deck</span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">Presentation · PDF</span>
+                                </span>
+
+                                <span class="text-slate-400 group-hover:text-indigo-600">&nearr;</span>
+                            </a>
+
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-end gap-3 border-t border-slate-200 px-6 py-4"></div>
+        </div>
+    </div>
+
+    <div id="modal-inventory" class="modal fixed inset-0 z-50 items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+        <a href="#works" class="absolute inset-0" aria-label="Close modal"></a>
+        <div class="relative w-full max-w-3xl rounded-2xl bg-white shadow-xl ring-1 ring-black/5 overflow-hidden">
+            <div class="flex items-start justify-between gap-4 border-b border-slate-200 px-6 py-4">
+                <div>
+                    <h3 class="text-base font-extrabold text-slate-900">Inventory Management System</h3>
+                    <p class="mt-1 text-sm text-slate-600">Laravel-Based Product and Stock Management Application</p>
+                </div>
+
+                <a href="#works" class="inline-flex h-10 w-10 items-center justify-center rounded-xl hover:bg-slate-100 transition" aria-label="Close modal">
+                    ✕
+                </a>
+            </div>
+
+            <div class="max-h-[70vh] overflow-y-auto px-6 py-5">
+                <div class="space-y-6">
+                    <img src="assets/Inventory Management App.png" alt="result">
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Description</h4>
+                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                            Inventory Management System is a web-based application built with Laravel
+                            to manage product records, categories, and stock movements.
+                            It provides product management, stock-in and stock-out transactions,
+                            and role-based access for Admin and Staff users.
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">What I Did</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Developed the application using Laravel and PHP.</li>
+                            <li>Designed the database structure and implemented migrations.</li>
+                            <li>Built product and category management features.</li>
+                            <li>Implemented stock-in and stock-out transaction workflows.</li>
+                            <li>Implemented user authentication and role-based access control.</li>
+                            <li>Created reusable Blade layouts and integrated the SeoDash template.</li>
+                            <li>Implemented role-based interface visibility and route protection.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Key Focus</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Product catalog and category management.</li>
+                            <li>Stock-in and stock-out transaction recording.</li>
+                            <li>Product image upload and product detail pages.</li>
+                            <li>Transaction history tracking.</li>
+                            <li>Admin and Staff access management.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Tech Stack</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">Laravel 13</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Blade</span>
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Bootstrap</span>
+                            <span class="skill-tag">Git</span>
+                        </div>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Core Application Features</h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Product CRUD operations with image upload.</li>
+                            <li>Category management and product categorization.</li>
+                            <li>Product listing, detail pages, and category information.</li>
+                            <li>Stock-in and stock-out transactions.</li>
+                            <li>Transaction records with product, user, transaction type, quantity, and notes.</li>
+                            <li>Transaction history and stock monitoring.</li>
+                            <li>User registration, login, and profile management.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-2">
+                            Database Design
+                        </h4>
+                        <p class="text-sm leading-relaxed text-slate-600 mb-2">
+                            The database consists of five core entities connected through
+                            relational database relationships.
+                        </p>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li><strong>Users:</strong> Stores user accounts and roles.</li>
+                            <li><strong>Profiles:</strong> Stores user profile information.</li>
+                            <li><strong>Categories:</strong> Stores product categories.</li>
+                            <li><strong>Products:</strong> Stores product details, prices, images, and stock quantities.</li>
+                            <li><strong>Transactions:</strong> Records stock movements and their associated users and products.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-2">
+                            Authentication & Access Control
+                        </h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>Authentication through user registration, login, and logout.</li>
+                            <li>Middleware protects authenticated application routes.</li>
+                            <li>Admin middleware restricts category and product management routes.</li>
+                            <li>Controller-level authorization protects management actions.</li>
+                            <li>Blade conditionals control the visibility of role-specific interface elements.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-2">
+                            Role-Based Access
+                        </h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>
+                                <strong>Admin:</strong>
+                                Can access all application routes, manage products and categories,
+                                and view and manage stock transactions.
+                            </li>
+                            <li>
+                                <strong>Staff:</strong>
+                                Can browse product listings and details, and record stock-in
+                                and stock-out transactions. Cannot create, update, or delete
+                                products and categories.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-2">
+                            Laravel Implementation
+                        </h4>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-slate-600">
+                            <li>MVC architecture with controllers and Blade views.</li>
+                            <li>Laravel migrations for database schema management.</li>
+                            <li>Eloquent ORM for model relationships and database operations.</li>
+                            <li>Query Builder for category CRUD operations.</li>
+                            <li>Reusable Blade master layout and page components.</li>
+                            <li>Route middleware for authentication and role restrictions.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900">Result</h4>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            Successfully developed a Laravel-based inventory management application
+                            that organizes product data, category records, and stock movements.
+                            The application provides separate access for Admin and Staff,
+                            helping users manage products and track stock transactions through
+                            a centralized web interface.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h4 class="text-sm font-bold text-slate-900 mb-3">
+                            Project Links
+                        </h4>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+                            <!-- GitHub Repository -->
+                            <a href="https://github.com/nolaristiyanti/IM-Sanbercode-Laravel-Web-Dev"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-slate-100 transition group-hover:bg-white">
+                                    <img src="assets/GitHub.png"
+                                        class="h-6 w-6 object-contain"
+                                        alt="GitHub">
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">
+                                        Source Code
+                                    </span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">
+                                        GitHub Repository
+                                    </span>
+                                </span>
+
+                                <span class="text-slate-400 group-hover:text-indigo-600">&nearr;</span>
+                            </a>
+
+                            <!-- Video Demo -->
+                            <a href="https://youtu.be/0cuePNX136w"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-red-50 transition group-hover:bg-white">
+                                    <svg class="h-5 w-5 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/>
+                                    </svg>
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">
+                                        Video Demo
+                                    </span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">
+                                        Application Walkthrough
+                                    </span>
+                                </span>
+
+                                <span class="text-slate-400 group-hover:text-indigo-600">&nearr;</span>
+                            </a>
+
+                            <!-- Project Deck -->
+                            <a href="assets/Inventory Management App.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex items-center gap-3 rounded-xl border border-gray-200 p-3 transition-all duration-200 hover:border-indigo-300 hover:bg-indigo-50/50 hover:shadow-sm">
+
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 transition group-hover:bg-white">
+                                    <img src="assets/powerpoint.png"
+                                        class="h-6 w-6 object-contain"
+                                        alt="Project Deck">
+                                </span>
+
+                                <span class="min-w-0 flex-1">
+                                    <span class="block text-sm font-semibold text-slate-900">
+                                        Project Deck
+                                    </span>
+                                    <span class="block text-xs text-slate-500 mt-0.5">
+                                        Presentation · PDF
+                                    </span>
+                                </span>
+
+                                <span class="text-slate-400 group-hover:text-indigo-600">&nearr;</span>
+                            </a>
+
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-end gap-3 border-t border-slate-200 px-6 py-4"></div>
+        </div>
+    </div>
+
+    <script src="./js/navigation.js" defer></script>
+
+    <div id="toast"
+        class="fixed bottom-6 right-6 z-[100] flex items-center gap-3
+                rounded-xl bg-slate-900 px-4 py-3 text-white shadow-xl
+                opacity-0 translate-y-3 pointer-events-none
+                transition-all duration-300"
+        role="status"
+        aria-live="polite">
+
+        <span class="text-green-400">✓</span>
+        <span id="toastMessage" class="text-sm font-medium">
+            Email copied!
+        </span>
+    </div>
+
+    <script>
+        document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+    </script>
 </body>
 </html>
